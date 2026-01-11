@@ -5,18 +5,6 @@ import statsmodels.api as sm
 
 
 def evaluate_model(model, X_test, y_test, model_name, feature_names):
-    """
-    Evaluate regression model using RMSE and MAE, 
-    and display key risk factors influencing the claim cost.
-    
-    Parameters:
-    - model: trained model (sklearn or statsmodels)
-    - X_test: test features (numpy array or DataFrame)
-    - y_test: test target
-    - model_name: string, name of the model
-    - feature_names: list of feature names (columns of X)
-    """
-
     
     if "glm" in model_name.lower():
         X_test = sm.add_constant(X_test, has_constant="add")

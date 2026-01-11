@@ -1,7 +1,3 @@
-"""
-Main script to compare regression models on insurance claim severity.
-Includes a barplot for RMSE, MAE, and key risk factors.
-"""
 
 from src.data_loader import load_and_split_merged
 from src.models import (

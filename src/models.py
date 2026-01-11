@@ -1,5 +1,3 @@
-"""Model definitions and training."""
-
 from sklearn.linear_model import LinearRegression
 from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
 import statsmodels.api as sm
